@@ -1,0 +1,7 @@
+[
+  {"id": 1, "title": "Монополия", "category": "стратегии", "amount": 6, "completed": true},
+  {"id": 2, "title": "Шахматы", "category": "стратегии", "amount": 2, "completed": false},
+  {"id": 3, "title": "Уно", "category": "карточные", "amount": 4, "completed": true},
+  {"id": 4, "title": "Мафия", "category": "ролевые", "amount": 10, "completed": false},
+  {"id": 5, "title": "Дженга", "category": "на ловкость", "amount": 3, "completed": false}
+]
